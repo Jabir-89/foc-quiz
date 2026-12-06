@@ -51,10 +51,15 @@ const multipleChoiceQuestions = [
     answer: 2
   },
   {
-    topic: "Chapter 1 - Computer Basics",
-    text: "A network that connects computers within a limited geographic area, such as a building, is a:",
-    options: ["WAN", "MAN", "LAN", "PAN"],
-    answer: 2
+    topic: "Chapter 1 - Communications and Networks",
+    text: "According to Chapter 1, a network is a collection of computers and devices connected together, often wirelessly, via ____.",
+    options: [
+      "communications devices and transmission media",
+      "input devices and output devices only",
+      "storage media and memory cards only",
+      "web browsers and search engines only"
+    ],
+    answer: 0
   },
   {
     topic: "Chapter 1 - Computer Basics",
@@ -82,9 +87,14 @@ const multipleChoiceQuestions = [
     answer: 2
   },
   {
-    topic: "Chapter 2 - The Internet",
-    text: "An IPv4 address consists of how many bits (represented as four octets)?",
-    options: ["32 bits", "48 bits", "64 bits", "128 bits"],
+    topic: "Chapter 2 - Connecting to the Internet",
+    text: "Which statement correctly describes the relationship among domain name, IP address, and DNS as presented in Chapter 2?",
+    options: [
+      "A DNS server translates a domain name into its associated IP address",
+      "An IP address translates a DNS server into a domain name",
+      "A domain name is a numeric sequence that replaces the need for an IP address",
+      "A DNS server assigns a domain name to a browser tab permanently"
+    ],
     answer: 0
   },
   {
@@ -175,9 +185,14 @@ const multipleChoiceQuestions = [
     answer: 0
   },
   {
-    topic: "Chapter 3 - Computers and Mobile Devices",
-    text: "Which mobile device feature is most directly related to biometric authentication?",
-    options: ["NFC payment", "Fingerprint scanner", "GPS navigation", "Bluetooth pairing"],
+    topic: "Chapter 3 - Mobile Devices",
+    text: "Which device, as defined in Chapter 3, is typically used in a home to stream digital media from a computer or network to a television, projector, or other entertainment device?",
+    options: [
+      "Portable media player",
+      "Digital media player (streaming media player)",
+      "E-book reader",
+      "Wearable device"
+    ],
     answer: 1
   },
   {
@@ -206,10 +221,15 @@ const multipleChoiceQuestions = [
     answer: 1
   },
   {
-    topic: "Chapter 4 - Programs and Apps",
-    text: "In a spreadsheet, a formula that adds cells A1 through A5 is most correctly written as:",
-    options: ["=SUM(A1:A5)", "=ADD(A1-A5)", "=TOTAL(A1..A5)", "=SUM(A1+A5)"],
-    answer: 0
+    topic: "Chapter 4 - Productivity Applications",
+    text: "According to Chapter 4, which software allows a user to plan, schedule, track, and analyze the events, resources, and costs of a project?",
+    options: [
+      "Accounting software",
+      "Project management software",
+      "Document management software",
+      "Personal finance software"
+    ],
+    answer: 1
   },
   {
     topic: "Chapter 4 - Programs and Apps",
