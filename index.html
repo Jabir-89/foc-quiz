@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Foundation of Computing Quiz - 30 hard multiple choice questions covering Chapters 1-4." />
+  <title>Foundation of Computing Quiz | 30 Questions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="glow glow-one"></div>
+  <div class="glow glow-two"></div>
+
+  <main class="page-shell">
+    <header class="hero-panel">
+      <div class="top-line">
+        <div class="brand-mark" aria-hidden="true">F</div>
+        <span>Foundation of Computing</span>
+      </div>
+      <div class="hero-content">
+        <div>
+          <p class="eyebrow">Chapters 1-4 · 30 Multiple Choice Questions</p>
+          <h1>Test Your<br><span>FOC Knowledge</span></h1>
+          <p class="hero-copy">A hard 30-question quiz covering Computer Basics, the Internet, Computers & Mobile Devices, and Programs & Apps. Choose carefully — the options are close.</p>
+        </div>
+        <div class="hero-badge" aria-label="30 questions">
+          <strong>30</strong>
+          <span>Questions</span>
+        </div>
+      </div>
+      <div class="unit-pills" aria-label="Chapters covered">
+        <span class="unit-pill c1"><i></i> Ch.1 Basics</span>
+        <span class="unit-pill c2"><i></i> Ch.2 Internet</span>
+        <span class="unit-pill c3"><i></i> Ch.3 Devices</span>
+        <span class="unit-pill c4"><i></i> Ch.4 Programs & Apps</span>
+      </div>
+    </header>
+
+    <section class="quiz-panel" aria-labelledby="quizTitle">
+      <div class="progress-header">
+        <div>
+          <p class="section-label">Your Progress</p>
+          <h2 id="quizTitle"><span id="answeredCount">0</span> of 30 answered</h2>
+        </div>
+        <div class="progress-percent" id="progressPercent">0%</div>
+      </div>
+      <div class="progress-track" aria-hidden="true"><div id="progressFill" class="progress-fill"></div></div>
+
+      <form id="quizForm" novalidate>
+        <div class="section-intro">
+          <span class="section-icon">1</span>
+          <div><p>Multiple Choice</p><span>Select the best answer for each question</span></div>
+        </div>
+        <div id="multipleChoiceContainer"></div>
+
+        <div class="submit-zone">
+          <div class="submit-note">
+            <span class="check-icon" aria-hidden="true">✓</span>
+            <p>After submitting, your score and a full answer review will appear.</p>
+          </div>
+          <button class="primary-button" type="submit">
+            <span>Submit Quiz</span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </button>
+        </div>
+        <p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section id="resultsPanel" class="results-panel" aria-labelledby="resultsTitle" hidden>
+      <div class="results-header">
+        <div>
+          <p class="section-label">Quiz Complete</p>
+          <h2 id="resultsTitle">Your Score</h2>
+        </div>
+        <div class="score-ring" id="scoreRing" aria-label="Score">
+          <div><strong id="scoreValue">0</strong><span>/ 30</span></div>
+        </div>
+      </div>
+      <div class="result-message" id="resultMessage"></div>
+      <div class="result-grid">
+        <div class="result-card"><span>Correct</span><strong id="correctCount">0</strong></div>
+        <div class="result-card"><span>Wrong</span><strong id="incorrectCount">0</strong></div>
+        <div class="result-card"><span>Unanswered</span><strong id="unansweredCount">0</strong></div>
+        <div class="result-card"><span>Percentage</span><strong id="percentageValue">0%</strong></div>
+      </div>
+      <div class="review-heading">
+        <div>
+          <p class="section-label">Answer Review</p>
+          <h3>See which answers need review</h3>
+        </div>
+        <button id="retakeButton" class="secondary-button" type="button">Retake Quiz</button>
+      </div>
+      <div id="reviewList" class="review-list"></div>
+    </section>
+
+    <footer class="page-footer">
+      <span>Foundation of Computing · Chapters 1-4</span>
+      <span>Good luck</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
